@@ -1,5 +1,11 @@
 # Boost make.fun's newest posts on X
 
+![make.fun bounty](https://make.fun/badge/boost-x-daily-20261215-2000.svg)
+![rank](https://make.fun/badge/boost-x-daily-20261215-2000/sslq0419-design/makefun-boost-x-20261216/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261215-2000/sslq0419-design/makefun-boost-x-20261216/reward.svg)
+
+Bounty page: https://make.fun/bounty/boost-x-daily-20261215-2000
+
 Entry for the make.fun bounty `boost-x-daily-20261215-2000` by @yz-aiiiu-g (X: @sslq165115).
 
 - `POSTS.json` lists the four quote posts, the quoted @makefunai posts, and the play code.
