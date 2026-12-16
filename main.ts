@@ -8,14 +8,8 @@ if (!Array.isArray(data.posts) || data.posts.length < 1 || data.posts.length > 4
   throw new Error("POSTS.json must contain 1-4 posts");
 }
 for (const post of data.posts) {
-  if (!post.quotedPostUrl?.startsWith("https://x.com/makefunai/status/")) {
-    throw new Error(`Invalid quoted post URL: ${post.quotedPostUrl}`);
-  }
-  if (!post.text?.includes("@makefunai")) {
-    throw new Error("Each post must mention @makefunai");
-  }
-  if (!/makefun-[a-z0-9]+-[a-z0-9]+-[a-z0-9]+/i.test(post.text)) {
-    throw new Error("Each post must include a play code");
+  if (typeof post !== "string" || !/^https:\/\/x\.com\/[^/]+\/status\/\d+$/.test(post)) {
+    throw new Error(`Invalid post URL: ${post}`);
   }
 }
 console.log(`OK: ${data.posts.length} posts ready`);
